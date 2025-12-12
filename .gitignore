@@ -1,0 +1,59 @@
+tmp/*
+!tmp/.keep
+!tmp/*.png
+
+./Cluster.trn
+
+.env
+.env.local
+.env.development
+.env.production
+
+# Arquivos bytecode / otimizados
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Arquivos de linting/tipagem
+.mypy_cache/
+.ruff_cache/
+
+# Arquivos do Jupyter Notebook
+*.ipynb_checkpoints/
+.ipynb_checkpoints/
+*.ipynb
+*.jlpmrc
+
+# Extensões C compiladas e arquivos de debug
+*.so
+*.dbg
+
+# Ambientes virtuais
+venv/
+.venv/
+env/
+ENV/
+
+# Logs do instalador do pip
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Artefatos de empacotamento
+*.egg-info/
+dist/
+build/
+.eggs/
+*.egg
+MANIFEST
+
+# Artefatos de teste
+.tox/
+.nox/
+.coverage
+.cache
+*.cover
+coverage.xml
+htmlcov/
+
+# Configurações do VS Code
+.vscode/
